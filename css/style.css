@@ -585,6 +585,10 @@ footer { border-top: 1px solid var(--hairline); padding: 40px 0; }
 .buy-plan .plan-price span { color: var(--ink-2); margin-inline-start: 4px; }
 .buy-plan .plan-sub { color: var(--ink-2); font-size: 13.5px; line-height: 1.55; margin: 0 0 22px; min-height: 4.65em; }
 .pay-slot { margin-top: auto; min-height: 56px; }
+.plan-buy { margin-top: auto; width: 100%; justify-content: center; text-align: center; min-height: 48px; }
+.plan-euro { font-size: 14px; color: var(--ink-2); margin: 16px 0 0; }
+.after-buy { margin-top: 32px; max-width: 640px; }
+.after-buy h3 { font-family: var(--font-serif); font-size: 18px; font-weight: 600; margin: 0; }
 .pay-loading, .pay-error { font-size: 13.5px; color: var(--ink-2); margin: 0; padding: 14px 0; }
 .pay-error { color: var(--stop); }
 .pay-error button { margin-top: 10px; }
