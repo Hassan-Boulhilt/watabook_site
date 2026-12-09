@@ -9,10 +9,10 @@
 /it/index.html      /it/   301
 
 # Web purchases use the shared store refund policy
-/refund        https://devandrepair.com/refund         301
-/fr/refund     https://devandrepair.com/refund?lang=fr 301
-/ar/refund     https://devandrepair.com/refund?lang=ar 301
-/es/refund     https://devandrepair.com/refund?lang=es 301
-/de/refund     https://devandrepair.com/refund         301
-/pt/refund     https://devandrepair.com/refund         301
-/it/refund     https://devandrepair.com/refund         301
+/refund        https://devandrepair.com/refund          301
+/fr/refund     https://devandrepair.com/refund?lang=fr  301
+/ar/refund     https://devandrepair.com/refund?lang=ar  301
+/es/refund     https://devandrepair.com/refund?lang=es  301
+/de/refund     https://devandrepair.com/refund          301
+/pt/refund     https://devandrepair.com/refund          301
+/it/refund     https://devandrepair.com/refund          301

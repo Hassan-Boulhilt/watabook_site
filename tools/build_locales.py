@@ -795,6 +795,12 @@ def write_redirects():
     for code, _, _ in LANGS:
         if code != "en":
             lines.append(f"/{code}/index.html".ljust(19) + f" /{code}/".ljust(7) + " 301")
+    lines += ["", "# Web purchases use the shared store refund policy"]
+    # The store has fr, ar and es texts; the other languages get its English page.
+    for code in ("", "fr", "ar", "es", "de", "pt", "it"):
+        query = f"?lang={code}" if code in ("fr", "ar", "es") else ""
+        path = f"/{code}/refund" if code else "/refund"
+        lines.append(path.ljust(15) + f"https://devandrepair.com/refund{query}".ljust(40) + " 301")
     open(os.path.join(ROOT, "_redirects"), "w", encoding="utf-8", newline="").write("\n".join(lines) + "\n")
 
 
