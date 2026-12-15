@@ -152,7 +152,7 @@ L = dict(
         </div>
 
         <h2 id="acceptance">1. Aceptación de las Condiciones</h2>
-        <p>Estas Condiciones de uso (&laquo;Condiciones&raquo;) son un acuerdo jurídicamente vinculante entre tú (&laquo;tú&raquo;, &laquo;Usuario&raquo;) y DevAndRepair (&laquo;nosotros&raquo;), el desarrollador de Watabook, que regula tu acceso a la aplicación móvil Watabook (la &laquo;App&raquo;) y su uso. Al instalar o usar la App confirmas que tienes edad suficiente para aceptar estas Condiciones en tu país de residencia y que has leído y entendido estas Condiciones y nuestra <a href="/es/privacy.html">Política de privacidad</a>, y que las aceptas.</p>
+        <p>Estas Condiciones de uso (&laquo;Condiciones&raquo;) son un acuerdo jurídicamente vinculante entre tú (&laquo;tú&raquo;, &laquo;Usuario&raquo;) y DevAndRepair (&laquo;nosotros&raquo;), el desarrollador de Watabook, que regula tu acceso a la aplicación móvil Watabook (la &laquo;App&raquo;) y su uso. Al instalar o usar la App confirmas que tienes edad suficiente para aceptar estas Condiciones en tu país de residencia y que has leído y entendido estas Condiciones y nuestra <a href="/es/privacy">Política de privacidad</a>, y que las aceptas.</p>
 
         <h2 id="description">2. Descripción del servicio</h2>
         <p>Watabook es un libro de mantenimiento para tu coche. Guarda tus vehículos, entradas de mantenimiento y combustible, recordatorios y documentos localmente en tu dispositivo, y ofrece un diccionario de consulta sin conexión de códigos de avería OBD-II y testigos del cuadro. Una función opcional, &laquo;Explicar de forma sencilla&raquo;, envía un código de avería a nuestro servicio de procesamiento con IA para obtener una explicación en lenguaje claro (véanse §6 y §7).</p>
@@ -161,7 +161,7 @@ L = dict(
         <h2 id="your-data">3. Sin cuenta, tus datos</h2>
         <ul>
           <li>Watabook no tiene cuenta ni inicio de sesión. No hay nada que podamos autenticar, suspender o recuperar por ti.</li>
-          <li>Todo lo que introduces se almacena localmente en tu dispositivo, como se describe en nuestra <a href="/es/privacy.html">Política de privacidad</a>. No conservamos ninguna copia.</li>
+          <li>Todo lo que introduces se almacena localmente en tu dispositivo, como se describe en nuestra <a href="/es/privacy">Política de privacidad</a>. No conservamos ninguna copia.</li>
           <li>Eres responsable de la seguridad de tu propio dispositivo (código de desbloqueo, copias de seguridad): si pierdes o restableces tu dispositivo sin copia de seguridad, pierdes tus datos de Watabook, ya que no podemos restaurar lo que nunca hemos tenido.</li>
           <li>Puedes exportar todo como CSV en cualquier momento, y al desinstalar la App se eliminan de forma permanente sus datos de tu dispositivo.</li>
         </ul>
@@ -251,9 +251,9 @@ L = dict(
         <p>Las suscripciones las factura Apple o Google, no nosotros: gestiónalas, cancélalas o restáuralas desde tu ID de Apple (Ajustes &rarr; tu nombre &rarr; Suscripciones) o desde Google Play (Play Store &rarr; Menú &rarr; Pagos y suscripciones).</p>
 
         <h3>¿Puedo recuperar mis datos si pierdo el móvil?</h3>
-        <p>Solo desde la copia de seguridad de tu propio dispositivo (iCloud / copia de seguridad de Google): Watabook no tiene cuenta ni copia en un servidor, por diseño (consulta nuestra <a href="/es/privacy.html">Política de privacidad</a>). Exportar de vez en cuando una copia en CSV es una buena costumbre.</p>
+        <p>Solo desde la copia de seguridad de tu propio dispositivo (iCloud / copia de seguridad de Google): Watabook no tiene cuenta ni copia en un servidor, por diseño (consulta nuestra <a href="/es/privacy">Política de privacidad</a>). Exportar de vez en cuando una copia en CSV es una buena costumbre.</p>
 
         <h3>¿La explicación de la IA es un diagnóstico real?</h3>
-        <p>No: es información general para ayudarte a entender un código de avería, nunca un sustituto de la inspección de un mecánico. Consulta nuestras <a href="/es/terms.html#disclaimer">Condiciones, §6</a>.</p>""",
+        <p>No: es información general para ayudarte a entender un código de avería, nunca un sustituto de la inspección de un mecánico. Consulta nuestras <a href="/es/terms#disclaimer">Condiciones, §6</a>.</p>""",
     ),
 )

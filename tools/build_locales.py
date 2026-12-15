@@ -133,7 +133,7 @@ FEAT_ICONS = [
 
 def path_of(code, page):
     base = "/" if code == "en" else f"/{code}/"
-    return base if page == "index" else f"{base}{page}.html"
+    return base if page == "index" else f"{base}{page}"  # clean URL, no .html (Pages serves it)
 
 
 def url_of(code, page):
@@ -682,9 +682,9 @@ def patch_sales(code, page, s):
     s = NAV_PRICING_RE.sub(f'<a href="{pro}">{W[code]["nav_pro"]}</a>', s)
     if refund_url(code) not in s.split("<footer>")[1]:
         # drop the old link to this site's own refund page, if any
-        s = re.sub(r'\n\s*<li><a href="[^"]*refund\.html">[^<]*</a></li>', "", s)
+        s = re.sub(r'\n\s*<li><a href="[^"]*refund(?:\.html)?">[^<]*</a></li>', "", s)
         s = re.sub(
-            r'(<li><a href="[^"]*terms\.html">[^<]*</a></li>)(\s*<li><a href="[^"]*support\.html">)',
+            r'(<li><a href="[^"]*terms(?:\.html)?">[^<]*</a></li>)(\s*<li><a href="[^"]*support(?:\.html)?">)',
             lambda m: m.group(1) + f'\n        <li><a href="{refund_url(code)}">{W[code]["nav_refunds"]}</a></li>' + m.group(2),
             s, count=1,
         )

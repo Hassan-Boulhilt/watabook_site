@@ -152,7 +152,7 @@ L = dict(
         </div>
 
         <h2 id="acceptance">1. Accettazione dei Termini</h2>
-        <p>Questi Termini di servizio (&laquo;Termini&raquo;) sono un accordo giuridicamente vincolante tra te (&laquo;tu&raquo;, &laquo;Utente&raquo;) e DevAndRepair (&laquo;noi&raquo;), lo sviluppatore di Watabook, che regola il tuo accesso e utilizzo dell'applicazione mobile Watabook (l'&laquo;App&raquo;). Installando o usando l'App confermi di avere l'età sufficiente per accettare questi Termini nel tuo paese di residenza e di aver letto, compreso e accettato questi Termini e la nostra <a href="/it/privacy.html">Informativa sulla privacy</a>.</p>
+        <p>Questi Termini di servizio (&laquo;Termini&raquo;) sono un accordo giuridicamente vincolante tra te (&laquo;tu&raquo;, &laquo;Utente&raquo;) e DevAndRepair (&laquo;noi&raquo;), lo sviluppatore di Watabook, che regola il tuo accesso e utilizzo dell'applicazione mobile Watabook (l'&laquo;App&raquo;). Installando o usando l'App confermi di avere l'età sufficiente per accettare questi Termini nel tuo paese di residenza e di aver letto, compreso e accettato questi Termini e la nostra <a href="/it/privacy">Informativa sulla privacy</a>.</p>
 
         <h2 id="description">2. Descrizione del servizio</h2>
         <p>Watabook è un libretto di manutenzione per la tua auto. Conserva i tuoi veicoli, le voci di manutenzione e carburante, i promemoria e i documenti localmente sul tuo dispositivo e offre un dizionario di consultazione offline dei codici guasto OBD-II e delle spie del cruscotto. Una funzione opzionale, &laquo;Spiega in modo semplice&raquo;, invia un codice guasto al nostro servizio di elaborazione con IA per ottenere una spiegazione in parole semplici (vedi §6 e §7).</p>
@@ -161,7 +161,7 @@ L = dict(
         <h2 id="your-data">3. Nessun account, i tuoi dati</h2>
         <ul>
           <li>Watabook non ha account né accesso. Non c'è nulla che possiamo autenticare, sospendere o recuperare per te.</li>
-          <li>Tutto ciò che inserisci è conservato localmente sul tuo dispositivo, come descritto nella nostra <a href="/it/privacy.html">Informativa sulla privacy</a>. Non ne conserviamo alcuna copia.</li>
+          <li>Tutto ciò che inserisci è conservato localmente sul tuo dispositivo, come descritto nella nostra <a href="/it/privacy">Informativa sulla privacy</a>. Non ne conserviamo alcuna copia.</li>
           <li>Sei responsabile della sicurezza del tuo dispositivo (codice di sblocco, backup): perdere o ripristinare il dispositivo senza un backup significa perdere i tuoi dati di Watabook, perché non possiamo ripristinare ciò che non abbiamo mai avuto.</li>
           <li>Puoi esportare tutto in CSV in qualsiasi momento, e disinstallare l'App elimina definitivamente i suoi dati dal tuo dispositivo.</li>
         </ul>
@@ -251,9 +251,9 @@ L = dict(
         <p>Gli abbonamenti sono fatturati da Apple o Google, non da noi: gestiscili, disdicili o ripristinali dal tuo ID Apple (Impostazioni &rarr; il tuo nome &rarr; Abbonamenti) o da Google Play (Play Store &rarr; Menu &rarr; Pagamenti e abbonamenti).</p>
 
         <h3>Posso riavere i miei dati se perdo il telefono?</h3>
-        <p>Solo dal backup del tuo dispositivo (iCloud / backup Google): Watabook non ha account né copia sul server, per scelta progettuale (vedi la nostra <a href="/it/privacy.html">Informativa sulla privacy</a>). Esportare ogni tanto un backup in CSV è una buona abitudine.</p>
+        <p>Solo dal backup del tuo dispositivo (iCloud / backup Google): Watabook non ha account né copia sul server, per scelta progettuale (vedi la nostra <a href="/it/privacy">Informativa sulla privacy</a>). Esportare ogni tanto un backup in CSV è una buona abitudine.</p>
 
         <h3>La spiegazione dell'IA è una vera diagnosi?</h3>
-        <p>No: è un'informazione generale per aiutarti a capire un codice guasto, mai un sostituto del controllo di un meccanico. Vedi i nostri <a href="/it/terms.html#disclaimer">Termini, §6</a>.</p>""",
+        <p>No: è un'informazione generale per aiutarti a capire un codice guasto, mai un sostituto del controllo di un meccanico. Vedi i nostri <a href="/it/terms#disclaimer">Termini, §6</a>.</p>""",
     ),
 )

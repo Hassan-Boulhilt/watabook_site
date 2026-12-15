@@ -152,7 +152,7 @@ L = dict(
         </div>
 
         <h2 id="acceptance">1. Annahme der Bedingungen</h2>
-        <p>Diese Nutzungsbedingungen (&bdquo;Bedingungen&ldquo;) sind eine rechtsverbindliche Vereinbarung zwischen dir (&bdquo;du&ldquo;, &bdquo;Nutzer&ldquo;) und DevAndRepair (&bdquo;wir&ldquo;, &bdquo;uns&ldquo;), dem Entwickler von Watabook, und regeln deinen Zugang zur mobilen Anwendung Watabook (die &bdquo;App&ldquo;) und deren Nutzung. Mit der Installation oder Nutzung der App bestätigst du, dass du in deinem Wohnsitzland alt genug bist, um diese Bedingungen anzunehmen, und dass du sie sowie unsere <a href="/de/privacy.html">Datenschutzerklärung</a> gelesen und verstanden hast und ihnen zustimmst.</p>
+        <p>Diese Nutzungsbedingungen (&bdquo;Bedingungen&ldquo;) sind eine rechtsverbindliche Vereinbarung zwischen dir (&bdquo;du&ldquo;, &bdquo;Nutzer&ldquo;) und DevAndRepair (&bdquo;wir&ldquo;, &bdquo;uns&ldquo;), dem Entwickler von Watabook, und regeln deinen Zugang zur mobilen Anwendung Watabook (die &bdquo;App&ldquo;) und deren Nutzung. Mit der Installation oder Nutzung der App bestätigst du, dass du in deinem Wohnsitzland alt genug bist, um diese Bedingungen anzunehmen, und dass du sie sowie unsere <a href="/de/privacy">Datenschutzerklärung</a> gelesen und verstanden hast und ihnen zustimmst.</p>
 
         <h2 id="description">2. Beschreibung des Dienstes</h2>
         <p>Watabook ist ein Wartungslogbuch für dein Auto. Es speichert deine Fahrzeuge, Service- und Tankeinträge, Erinnerungen und Dokumente lokal auf deinem Gerät und bietet ein Offline-Nachschlagewerk zu OBD-II-Fehlercodes und Kontrollleuchten. Eine optionale Funktion &bdquo;Einfach erklären&ldquo; sendet einen Fehlercode an unseren KI-Verarbeitungsdienst, um eine Erklärung in einfacher Sprache zu erhalten (siehe §6 und §7).</p>
@@ -161,7 +161,7 @@ L = dict(
         <h2 id="your-data">3. Kein Konto, deine Daten</h2>
         <ul>
           <li>Watabook hat kein Konto und keine Anmeldung. Es gibt nichts, was wir für dich authentifizieren, sperren oder wiederherstellen könnten.</li>
-          <li>Alles, was du eingibst, wird lokal auf deinem Gerät gespeichert, wie in unserer <a href="/de/privacy.html">Datenschutzerklärung</a> beschrieben. Wir besitzen keine Kopie davon.</li>
+          <li>Alles, was du eingibst, wird lokal auf deinem Gerät gespeichert, wie in unserer <a href="/de/privacy">Datenschutzerklärung</a> beschrieben. Wir besitzen keine Kopie davon.</li>
           <li>Du bist für die Sicherheit deines Geräts selbst verantwortlich (Code, Backups) – wenn du dein Gerät ohne Backup verlierst oder zurücksetzt, gehen deine Watabook-Daten verloren, denn wir können nichts wiederherstellen, was wir nie hatten.</li>
           <li>Du kannst jederzeit alles als CSV exportieren, und mit der Deinstallation der App werden ihre Daten endgültig von deinem Gerät gelöscht.</li>
         </ul>
@@ -251,9 +251,9 @@ L = dict(
         <p>Abonnements werden von Apple oder Google abgerechnet, nicht von uns – verwalte, kündige oder stelle sie über deine Apple-ID (Einstellungen &rarr; dein Name &rarr; Abonnements) oder Google Play (Play Store &rarr; Menü &rarr; Zahlungen &amp; Abos) wieder her.</p>
 
         <h3>Bekomme ich meine Daten zurück, wenn ich mein Handy verliere?</h3>
-        <p>Nur aus deinem eigenen Geräte-Backup (iCloud / Google-Geräte-Backup) – Watabook hat bewusst kein Konto und keine Kopie auf einem Server (siehe unsere <a href="/de/privacy.html">Datenschutzerklärung</a>). Ab und zu ein CSV-Backup zu exportieren ist eine gute Gewohnheit.</p>
+        <p>Nur aus deinem eigenen Geräte-Backup (iCloud / Google-Geräte-Backup) – Watabook hat bewusst kein Konto und keine Kopie auf einem Server (siehe unsere <a href="/de/privacy">Datenschutzerklärung</a>). Ab und zu ein CSV-Backup zu exportieren ist eine gute Gewohnheit.</p>
 
         <h3>Ist die KI-Erklärung eine echte Diagnose?</h3>
-        <p>Nein – sie ist eine allgemeine Information, die dir hilft, einen Fehlercode zu verstehen, und nie ein Ersatz für die Prüfung durch eine Werkstatt. Siehe unsere <a href="/de/terms.html#disclaimer">Bedingungen, §6</a>.</p>""",
+        <p>Nein – sie ist eine allgemeine Information, die dir hilft, einen Fehlercode zu verstehen, und nie ein Ersatz für die Prüfung durch eine Werkstatt. Siehe unsere <a href="/de/terms#disclaimer">Bedingungen, §6</a>.</p>""",
     ),
 )

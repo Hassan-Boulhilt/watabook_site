@@ -152,7 +152,7 @@ L = dict(
         </div>
 
         <h2 id="acceptance">1. Aceitação dos Termos</h2>
-        <p>Estes Termos de utilização (&laquo;Termos&raquo;) constituem um acordo juridicamente vinculativo entre si (&laquo;você&raquo;, &laquo;Utilizador&raquo;) e a DevAndRepair (&laquo;nós&raquo;), o programador do Watabook, que rege o seu acesso e utilização da aplicação móvel Watabook (a &laquo;App&raquo;). Ao instalar ou usar a App, confirma que tem idade suficiente para aceitar estes Termos no seu país de residência e que leu, compreendeu e aceita estes Termos e a nossa <a href="/pt/privacy.html">Política de privacidade</a>.</p>
+        <p>Estes Termos de utilização (&laquo;Termos&raquo;) constituem um acordo juridicamente vinculativo entre si (&laquo;você&raquo;, &laquo;Utilizador&raquo;) e a DevAndRepair (&laquo;nós&raquo;), o programador do Watabook, que rege o seu acesso e utilização da aplicação móvel Watabook (a &laquo;App&raquo;). Ao instalar ou usar a App, confirma que tem idade suficiente para aceitar estes Termos no seu país de residência e que leu, compreendeu e aceita estes Termos e a nossa <a href="/pt/privacy">Política de privacidade</a>.</p>
 
         <h2 id="description">2. Descrição do serviço</h2>
         <p>O Watabook é um livro de manutenção para o seu carro. Guarda os seus veículos, entradas de manutenção e combustível, lembretes e documentos localmente no seu dispositivo, e oferece um dicionário de consulta offline de códigos de avaria OBD-II e luzes do painel. Uma funcionalidade opcional, &laquo;Explicar de forma simples&raquo;, envia um código de avaria ao nosso serviço de processamento com IA para obter uma explicação em linguagem simples (ver §6 e §7).</p>
@@ -161,7 +161,7 @@ L = dict(
         <h2 id="your-data">3. Sem conta, os seus dados</h2>
         <ul>
           <li>O Watabook não tem conta nem início de sessão. Não há nada que possamos autenticar, suspender ou recuperar por si.</li>
-          <li>Tudo o que introduz é guardado localmente no seu dispositivo, como descrito na nossa <a href="/pt/privacy.html">Política de privacidade</a>. Não temos qualquer cópia.</li>
+          <li>Tudo o que introduz é guardado localmente no seu dispositivo, como descrito na nossa <a href="/pt/privacy">Política de privacidade</a>. Não temos qualquer cópia.</li>
           <li>É responsável pela segurança do seu próprio dispositivo (código de desbloqueio, cópias de segurança): perder ou repor o dispositivo sem cópia de segurança significa perder os seus dados do Watabook, pois não podemos restaurar o que nunca tivemos.</li>
           <li>Pode exportar tudo em CSV a qualquer momento, e desinstalar a App elimina permanentemente os seus dados do dispositivo.</li>
         </ul>
@@ -251,9 +251,9 @@ L = dict(
         <p>As subscrições são faturadas pela Apple ou pelo Google, não por nós: pode geri-las, cancelá-las ou restaurá-las no seu ID Apple (Definições &rarr; o seu nome &rarr; Subscrições) ou no Google Play (Play Store &rarr; Menu &rarr; Pagamentos e subscrições).</p>
 
         <h3>Posso recuperar os meus dados se perder o telemóvel?</h3>
-        <p>Apenas a partir da cópia de segurança do seu próprio dispositivo (iCloud / cópia de segurança Google): o Watabook não tem conta nem cópia num servidor, por conceção (veja a nossa <a href="/pt/privacy.html">Política de privacidade</a>). Exportar de vez em quando uma cópia em CSV é um bom hábito.</p>
+        <p>Apenas a partir da cópia de segurança do seu próprio dispositivo (iCloud / cópia de segurança Google): o Watabook não tem conta nem cópia num servidor, por conceção (veja a nossa <a href="/pt/privacy">Política de privacidade</a>). Exportar de vez em quando uma cópia em CSV é um bom hábito.</p>
 
         <h3>A explicação da IA é um diagnóstico real?</h3>
-        <p>Não: é informação geral para o ajudar a compreender um código de avaria, nunca um substituto da inspeção de um mecânico. Veja os nossos <a href="/pt/terms.html#disclaimer">Termos, §6</a>.</p>""",
+        <p>Não: é informação geral para o ajudar a compreender um código de avaria, nunca um substituto da inspeção de um mecânico. Veja os nossos <a href="/pt/terms#disclaimer">Termos, §6</a>.</p>""",
     ),
 )
